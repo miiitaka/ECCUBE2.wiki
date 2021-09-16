@@ -44,3 +44,8 @@ docker-compose -f docker-compose.yml -f docker-compose.mysql.yml up
 
 ## windowsからWSLファイルシステムへのアクセス
 エクスプローラを開き、パスに\\\wsl$を入力すると、WSLのディストリビューション毎のファイルシステムにアクセスできます。
+
+## dockerコンテナの切り替え
+```
+docker exec -it コンテナ名 bash
+```
