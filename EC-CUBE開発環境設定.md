@@ -36,11 +36,11 @@ docker-compose -f docker-compose.yml -f docker-compose.mysql.yml up
 ```
 ※インストール中、eccube_install.sh で Permission denied で止まってしまったら強制終了して、dockerのVolumes/Images/Containersをremoveして再度実行する。（removeしないとうまくいかないです）
 
-##EC-CUBEへのアクセス
+## EC-CUBEへのアクセス
 - フロント画面 - https://localhost:4430/
 - 管理画面 - https://localhost:4430/admin/
 - 管理画面のID: admin
 - 管理画面のPW: password
 
-##windowsからWSLファイルシステムへのアクセス
+## windowsからWSLファイルシステムへのアクセス
 エクスプローラを開き、パスに\\\wsl$を入力すると、WSLのディストリビューション毎のファイルシステムにアクセスできます。
