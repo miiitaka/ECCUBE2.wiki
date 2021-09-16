@@ -1,24 +1,29 @@
-##WSL2インストール
+## WSL2インストール
+
 【公式】 https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
 
-##Docker のインストール
-###ダウンロード
+## Docker のインストール
+
+### ダウンロード
+
 https://www.docker.com/products/docker-desktop
 
-##EC-CUBEのインストール
-###Github からクローン（Ubuntu内で）
+## EC-CUBEのインストール
+
+### Github からクローン（Ubuntu内で）
+
 ```
 git clone https://github.com/EC-CUBE/ec-cube2.git
 ```
 
 ※Git管理する場合はZipファイルをダウンロードしてGit管理ファイル（.git）を削除して自リポジトリにコピーする
 
-###ディレクトリ移動
+### ディレクトリ移動
 ```
 cd ec-cube2
 ```
 
-###インストーラーのパーミッション確認
+### インストーラーのパーミッション確認
 インストール用のShellファイルの権限を確認して実行権限がなければ権限を付与する
 
 ```
